@@ -20,7 +20,7 @@ Choose a piece of furniture, change its wood, fabric and width, then stand it in
 
 ## How it works
 
-![Choices, build, export, place](docs/flow.svg)
+![Choose, build, export, then place it in your room](docs/how.jpg)
 
 Most 3D shops store one file for every variation. Four pieces, four frames, four fabrics and ten widths would already be hundreds of files. Here nothing is stored: the furniture is made from code when you choose it.
 
