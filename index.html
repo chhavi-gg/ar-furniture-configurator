@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AR Furniture Configurator</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<main id="view" aria-label="3D product view"></main>
+<aside>
+  <h1>Build it, then place it</h1>
+  <fieldset id="products"><legend>Piece</legend></fieldset>
+  <fieldset id="frames"><legend>Frame</legend></fieldset>
+  <fieldset id="fabrics"><legend>Fabric</legend></fieldset>
+  <label class="range">Width <output id="widthOut"></output>
+    <input id="width" type="range" min="0" max="1" step="0.01">
+  </label>
+  <p id="size"></p>
+  <div class="actions">
+    <button id="ar" class="primary">View in my room</button>
+    <button id="glb">Download GLB</button>
+    <button id="link">Copy link</button>
+  </div>
+  <p id="note" role="status"></p>
+</aside>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
