@@ -25,8 +25,8 @@ renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 view.append(renderer.domElement);
 
 const scene = new THREE.Scene();
-scene.background = new THREE.Color('#e9e2d6');
-scene.fog = new THREE.Fog('#e9e2d6', 4, 9);
+scene.background = new THREE.Color('#f1f2f5');
+scene.fog = new THREE.Fog('#f1f2f5', 4, 9);
 scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
 scene.environmentIntensity = 0.55;
 
