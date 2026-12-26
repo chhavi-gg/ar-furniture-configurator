@@ -6,6 +6,14 @@ Choose a piece of furniture, change its wood, fabric and width, then stand it in
 
 ![A lounge chair with an oak frame and rust fabric, next to the design controls](docs/chair.jpg)
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | Anyone curious about AR in shops. Developers can read how it is built |
+| **Know first** | Nothing to try it. JavaScript to change it |
+| **Why it matters** | A photo can't tell you whether a sofa fits. Seeing it in your room at real size can |
+| **At the end** | A clear example of AR that solves a real problem |
+| **Time and cost** | 2 minutes to try, a weekend to change. Free |
+
 | Sofa in walnut and moss | Coffee table in brass | Floor lamp in black steel |
 |---|---|---|
 | ![Green three-seat sofa](docs/sofa.jpg) | ![Round brass table](docs/table.jpg) | ![Black floor lamp](docs/lamp.jpg) |
@@ -17,6 +25,20 @@ Choose a piece of furniture, change its wood, fabric and width, then stand it in
 - **View in my room** places the exact design in AR at true size.
 - **Download GLB** gives you the model for Blender, Unity or a shop page.
 - **Copy link** shares the design. The choices live in the address, so there is no database.
+
+## Three ideas to try
+
+- **Easy:** Add a new wood or fabric.
+- **Medium:** Add a new piece, such as a bookshelf, and show a price that changes with the design.
+- **Harder:** Build the same for one real local shop with its own products.
+
+## Where this is used at work
+
+Furniture, fashion and car brands use product viewers like this. The work is shared by 3D artists, web developers and designers.
+
+## Next step
+
+Try the version for faces, [Glasses Try-On AR](https://github.com/chhavi-gg/glasses-try-on-ar). To build your first one, start with [WebAR Starter](https://github.com/chhavi-gg/webar-starter), or see [the AR/VR path](https://github.com/chhavi-gg/xr-developer-roadmap).
 
 ## How it works
 
@@ -58,12 +80,6 @@ New woods and fabrics need only one line in `catalogue.js`.
 | Computer | Yes | No. Copy the link to a phone |
 
 **Tested:** the 3D view, every piece, export and the message shown without AR, in Chrome on a computer. The AR step still needs checking on real phones.
-
-## Ideas for next time
-
-- Prices that change with the design
-- Two pieces in one room
-- A dining chair, a bookshelf, a bed
 
 ## Built with
 
